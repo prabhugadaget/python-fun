@@ -1,2 +1,2 @@
-# python-fun
-all will save here
+# python-fundamentals_B98
+All my Python files will be saved here
